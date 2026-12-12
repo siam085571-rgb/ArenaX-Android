@@ -24,7 +24,6 @@ jobs:
 
       - name: Build APK
         run: |
-          cd arenax-android
           chmod +x gradlew
           ./gradlew assembleDebug
 
@@ -32,4 +31,4 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: ArenaX-APK
-          path: arenax-android/app/build/outputs/apk/debug/*.apk
+          path: app/build/outputs/apk/debug/*.apk
